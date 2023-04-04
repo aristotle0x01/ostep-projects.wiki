@@ -6,4 +6,6 @@
 ## chap6 limited direct execution
 on how _**context switch**_ is done in os, very important
 * limit access -> system call
+![image](https://user-images.githubusercontent.com/2216435/229745579-1fbec3f4-9754-4f2d-9305-5bf2f862c893.png)
 * limit exe time -> schedule
+
